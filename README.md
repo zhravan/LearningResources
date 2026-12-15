@@ -150,6 +150,7 @@ with Floyd Smith(Nginx), is having set of articles which contain information abo
 - [REQ | RES](https://reqres.in/) : Hosted REST-API ready to respond to your AJAX requests.
 - [CountAPI](https://countapi.xyz/) :  This API allows you to create simple numeric counters. IaaS, Integer as a Service.
 - [CurlShot](https://curlshot.com/docs) : Hosted screenshot API that turns a URL or HTML into a PNG, JPEG, WebP or PDF with one GET request; free plan with 100 screenshots/month.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) : Zero-auth OpenAPI 3.1 medical search and knowledge-graph API, Streamable HTTP Remote MCP server, 5 `SKILL.md` clinical/nutrition skills, 16 free WHO Asia-Pacific calculators, and 15-language health directory.
 
 
 
