@@ -15,6 +15,7 @@
   - [Programming for Everybody (Getting Started with Python)](https://www.coursera.org/learn/python) : This course aims to teach everyone the basics of programming computers using Python. **ONE OF THE BEST ONE**
   - [Python Programming Tutorials](https://pythonprogramming.net/python-fundamental-tutorials/) : Getting Started with the basics of programming with Python 3!
   - [Full Stack Python](https://www.fullstackpython.com/) : Full Stack Python explains programming concepts in plain language and provides links to the best tutorials for those topics.
+  - [Paul's Python Course](https://paulspythoncourse.com) : Free, browser-based Python course where you learn by building 116 projects, from print() to machine learning.
 
 
 - #### YouTube Channels
