@@ -282,6 +282,7 @@ _______
 - [APPLORE](https://applore.app/app-icon-generator) - Free tool that exports every iOS, Android and web app icon size from one image, no sign-up needed.
 - [Frink](https://frink.dev) - Fine-tuned automation for everyone: visual workflows where AI coding agents act on your tickets, errors and schedules, and ask before they change anything. Works with Claude Code, Codex, OpenCode, GitHub Copilot and Cursor. Local and open source, on macOS and Linux.
 - [deed.page](https://deed.page/) - Static hosting for AI agents and scripts: one HTTP PUT or the MCP server publishes an HTML file or folder to a permanent `https://<slug>.deed.page` URL. Free plan with no signup; open-source agent skill at [f-o-x11/deed-page-skill](https://github.com/f-o-x11/deed-page-skill).
+- [SpokesX Video Bitrate Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) : Browser-based zero-upload calculator for target video bitrate, Bits-Per-Pixel (BPP), H.264/H.265/VP9/AV1 file sizes, HTML5 web LCP buffer checks, and local FFmpeg faststart commands.
 - [agent-qa](https://github.com/vostride/agent-qa) : Natural-language testing for web, Android, and iOS with advanced memidex memory and self-improvement.
 - [Pic2Vector](https://pic2vector.com/) - Free browser-based converter that traces PNG, JPG, and WebP images into SVG vector graphics locally with WebAssembly.
 
