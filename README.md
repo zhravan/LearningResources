@@ -268,6 +268,7 @@ _______
 ### Writers, Creatives and Blogs
 - [Cartoon Gravity](https://www.cartoongravity.com/) : Julian Simpson's public brain.
 - [Salman's Sea of Stories](https://salmanrushdie.substack.com/) : An ocean of stories from Salman Rushdie.
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) : Free bilingual technical blog featuring 140 original AI engineering deep dives, LLM benchmarks, and open-source developer guides (RSS available).
 
 _______
 
