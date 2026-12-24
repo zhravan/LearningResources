@@ -54,7 +54,6 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
   - [First Contributions](https://firstcontributions.github.io/) : Make your first open source contribution in 5 minutes
   - [First Timers Only](https://www.firsttimersonly.com/) : Friendly Open Source projects should reserve specific issues for newbies.
   - [Up For Grabs](https://up-for-grabs.net/#/) :  **Up-for-Grabs** is a site that aggregates (rolls up and makes easy to explore) projects that actively want help. They label those projects with things like “up-for-grabs”, “jump-in” or “help wanted.”
-- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Free bilingual technical blog featuring 140 original AI engineering deep dives, LLM benchmarks, and open-source developer guides (RSS available).
 
 
 ### List of Open Source Projects Available for Contributions
@@ -269,6 +268,7 @@ _______
 ### Writers, Creatives and Blogs
 - [Cartoon Gravity](https://www.cartoongravity.com/) : Julian Simpson's public brain.
 - [Salman's Sea of Stories](https://salmanrushdie.substack.com/) : An ocean of stories from Salman Rushdie.
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) : Free bilingual technical blog featuring 140 original AI engineering deep dives, LLM benchmarks, and open-source developer guides (RSS available).
 
 _______
 
