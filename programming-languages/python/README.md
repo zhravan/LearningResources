@@ -44,4 +44,5 @@
     -  [Invent with Python](https://inventwithpython.com/) : Invent with Python by Al Sweigart, he is a professional software developer who teaches programming to kids and adults. Sweigart has written several bestselling programming books for beginners
     -  [Think Python](https://greenteapress.com/wp/think-python/) : Think Python is an introduction to Python programming for beginners. It starts with basic concepts of programming, and is carefully designed to define all terms when they are first used and to develop each new concept in a logical progression.
     -  [Automate The Boring Stuff](https://automatetheboringstuff.com/) : The best part of programming is the triumph of seeing the machine do something useful. Automate the Boring Stuff with Python frames all of programming as these small triumphs; it makes the boring fun.
+    -  [Coffee Break Python Workbook](https://www.amazon.com/dp/B07WQR91PF) : Workbook by Christian Mayer with short Python puzzles and exercises that practise core Python concepts one small problem at a time.
  
